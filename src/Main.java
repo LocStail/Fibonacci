@@ -1,8 +1,12 @@
+import java.util.Scanner;
+
 public  class Main {
     private static long[] fibonacciCash;
 
     public static void main(String[] args) {
-        int n = 10;
+        Scanner input = new Scanner(System.in);
+        System.out.print("Enter the number of terms you want to fibonacci series: ");
+        int n = input.nextInt();
 
         fibonacciCash = new long[n + 1];
 
